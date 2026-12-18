@@ -1,0 +1,11 @@
+# Godot
+.godot/
+*.tmp
+*.TMP
+~*
+
+# сборки лежат в релизах на GitHub
+builds/
+*.apk
+*.idsig
+*.exe
