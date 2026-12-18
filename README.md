@@ -1,5 +1,7 @@
 # osu! LEGENDS: RAID OF 727
 
+<p align="center"><img src="docs/preview.png" alt="osu! LEGENDS: RAID OF 727" width="360"></p>
+
 Игра, сделанная чисто под видео: **[смотреть на YouTube](https://www.youtube.com/watch?v=5z1lMwdR41Q&t=584s)**.
 
 **Скачать готовую игру** - во вкладке [Releases](https://github.com/AlexanderPatsukov/OsuMobileGacha/releases/latest): `osu_legends.exe` для Windows (один файл, ничего ставить не надо) и `osu_legends.apk` для Android.
